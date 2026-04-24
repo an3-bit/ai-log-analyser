@@ -1,0 +1,6 @@
+192.168.1.15 - - [23/Oct/2023:10:05:01 +0000] "GET /products HTTP/1.1" 200 1024
+203.0.113.42 - - [23/Oct/2023:10:05:15 +0000] "GET /product?id=1' OR 1=1-- HTTP/1.1" 500 432
+198.51.100.7 - - [23/Oct/2023:10:05:22 +0000] "GET /product?id=1 UNION SELECT username, password FROM users-- HTTP/1.1" 200 5120
+203.0.113.42 - - [23/Oct/2023:10:06:01 +0000] "POST /login HTTP/1.1" 401 210 "admin' --"
+192.168.1.15 - - [23/Oct/2023:10:06:05 +0000] "GET /about HTTP/1.1" 200 850
+198.51.100.7 - - [23/Oct/2023:10:06:15 +0000] "GET /product?id=1; DROP TABLE products-- HTTP/1.1" 500 412
