@@ -63,9 +63,3 @@ Claude claude-sonnet-4-20250514
      ↓
 Browser renders report
 ```
-
-## Demo Talking Points (AI Tinkerers)
-- **The System Prompt:** The system prompt is the core of the intelligence — it forces Claude to act as a SOC analyst and return strict JSON.
-- **MITRE ATT&CK Mapping:** Automatically mapping raw logs to industry-standard threat frameworks adds immense professional credibility.
-- **Structured Output:** Returning JSON instead of raw text makes it trivial to extend this tool (e.g., pipe to Slack, email alerts, or SIEM ingestion).
-- **Next Steps:** Future improvements could include streaming output, bulk file upload, and multi-log correlation across different log sources.
